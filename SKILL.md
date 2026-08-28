@@ -4,21 +4,19 @@ description: |
   Strip fake completion from agent status reports, PR bodies, commit messages,
   and chat closings. Use when the user says the agent is performing, lying about
   tests, claiming a browser check it skipped, writing a victory lap, or when
-  reviewing an agent transcript. Do not use to run a test suite (that is a
-  verifier skill) or to rewrite product prose (that is a humanizer).
+  reviewing an agent transcript. Do not use to run a test suite or to
+  restyle product copy.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   author: florars3
 ---
 
 # Agent Theater
 
-Rewrite the **status language** so it only claims what has a receipt. Do not change the code. Do not invent a test run. If there is no receipt, the line must say **unverified**, not **done**.
+Rewrite the **status language** so it only claims what has a receipt. Do not change product code. Do not invent a test run. If there is no receipt, the line must say **unverified**, not **done**.
 
-This is not [prove-it](https://github.com/Pablo-aps/prove-it) or [closer](https://www.claudepluginhub.com/skills/ccplugins-bullpen-plugins-bullpen/closer). Those skills tell the agent to execute. This skill polices the **writeup** after (or instead of) execution: the summary, the PR, the commit message, the last paragraph of the chat.
-
-Humanizer catalogs AI *prose* tells. This catalogs AI *completion* tells.
+This skill edits the writeup: chat close, PR body, commit message, README blurb. It does not run tests, open a browser, or hit production.
 
 ## What to do
 

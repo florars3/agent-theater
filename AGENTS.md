@@ -1,6 +1,6 @@
 # Guide for agents
 
-This repo's public product is **agent-theater**. Do not turn it into a test runner, an Excalidraw skill, or a humanizer clone.
+This repo's public product is **agent-theater**. Do not turn it into a test runner or a diagram skill. Keep README focused on what the skill is, who it is for, and how to use it. Do not define it by other skills.
 
 ## Layout
 
