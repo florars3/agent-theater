@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sketchy-flowchart",
+  "description": "PNG figure packs of sketchy process maps for talks and posts. Not an Excalidraw exporter.",
+  "version": "1.1.0",
+  "author": {
+    "name": "florars3",
+    "url": "https://github.com/florars3"
+  },
+  "homepage": "https://github.com/florars3/sketchy-flowchart",
+  "repository": "https://github.com/florars3/sketchy-flowchart",
+  "license": "MIT",
+  "keywords": ["flowchart", "png", "slides", "whiteboard", "process-map", "image"],
+  "skills": ["./"]
+}

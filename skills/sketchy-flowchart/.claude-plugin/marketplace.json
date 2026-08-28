@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "sketchy-flowchart",
+  "owner": {
+    "name": "florars3",
+    "url": "https://github.com/florars3"
+  },
+  "description": "Install Sketchy Flowchart as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "sketchy-flowchart",
+      "source": "./",
+      "description": "PNG figure packs of sketchy process maps for talks and posts. Not an Excalidraw exporter.",
+      "license": "MIT",
+      "keywords": ["flowchart", "png", "slides", "whiteboard", "process-map", "image"]
+    }
+  ]
+}

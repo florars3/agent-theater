@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+.skills.json
+skills-lock.json
+agent-tools/

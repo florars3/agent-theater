@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "agent-theater",
+  "description": "Strip fake completion from agent status reports. Claims need receipts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "florars3",
+    "url": "https://github.com/florars3"
+  },
+  "homepage": "https://github.com/florars3/agent-theater",
+  "repository": "https://github.com/florars3/agent-theater",
+  "license": "MIT",
+  "keywords": ["verification", "honesty", "pr", "commit", "agent-skills", "status"],
+  "skills": ["./"]
+}
